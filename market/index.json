@@ -74,6 +74,18 @@
       },
       "versions": [
         {
+          "version": "2.0.0",
+          "publishTimestamp": 1797447943,
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/let5sne/dsh-input-predict",
+            "commit": "5ceb3264a11054c30f31276fad1b1787a0b34a27"
+          }
+        },
+        {
           "version": "1.0.1",
           "publishTimestamp": 1795184718,
           "engines": {
