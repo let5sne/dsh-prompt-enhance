@@ -16,6 +16,16 @@
       "repository": { "url": "https://github.com/let5sne/dsh-prompt-enhance" },
       "versions": [
         {
+          "version": "1.1.0",
+          "publishTimestamp": 1797448238,
+          "engines": { "dsh": "^0.3.0-rc.3" },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/let5sne/dsh-prompt-enhance",
+            "commit": "d6ced4427c1ade67b235b2f07afab735cf2cbcb1"
+          }
+        },
+        {
           "version": "1.0.3",
           "publishTimestamp": 1795186471,
           "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0" },
