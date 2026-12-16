@@ -1,5 +1,11 @@
 # 更新记录
 
+## 1.1.0 — 2026-12-17
+
+- 适配 DSH **0.3.0-rc.3**（Desktop）：核对 `useInput` / `inputActions.setDraft`、`llm.stream`、`agentDefaultModel.currentSelection` 与槽位注册契约，均与 0.2.2 一致，未改动运行时调用代码。
+- `engines.dsh` 改为 `^0.3.0-rc.3`；需要旧版 DSH 的用户继续使用 1.0.3。
+- 0.3.0 起自定义 HTTP 路由默认需要已认证的 Peer，插件的同源 fetch 依赖页面会话凭据。
+
 ## 1.0.3 — 2026-11-20
 
 - 兼容 DSH **0.2.2-rc.5**：复验 Host 增强接口与输入区按钮，无需改写插件代码。

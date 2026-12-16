@@ -72,13 +72,14 @@ https://let5sne.github.io/dsh-prompt-enhance/market/index.json
 
 ## 兼容性
 
-- `engines.dsh: ">=0.2.0-rc.2 <0.3.0"`；已在 **0.2.2-rc.5**（Desktop）上复验，此前在 0.2.2-rc.1 上开发与验证。
-- 0.2.2-rc.5 复验范围：Host 增强接口在带 `Origin` 的同源请求下返回 200 并正常改写；跨源请求仍返回 403；输入区魔法棒按钮正常渲染。
+- `engines.dsh: "^0.3.0-rc.3"`；适配 **0.3.0-rc.3**（Desktop）。早期版本（0.2.x / 0.2.2-rc.5）需使用 1.0.3。
+- 0.3.0-rc.3 的 `InputActions`（`setDraft`）、`useInput`、`llm.stream`、`agentDefaultModel.currentSelection` 与槽位注册契约与 0.2.2 一致，插件无需改动调用代码。
+- 0.3.0 起 HTTP 路由默认要求已认证的 Peer；插件使用同源的相对 `fetch`，依赖页面自身的会话凭据。
 - Host 需要 Web GUI 进程提供 `webServer`、`llm` 与 `agentDefaultModel` 三项服务；缺少硬依赖时 Host 插件不能激活。服务存在但尚未配置默认模型时，增强请求会返回错误，提示前往设置选择模型。
 
 ## 更新记录
 
-当前版本为 **1.0.3**，在 DSH 0.2.2-rc.5 上复验通过，并把 `engines.dsh` 的上界收紧到 `<0.3.0`。完整变更见 [CHANGELOG.md](CHANGELOG.md)。市场索引固定到发布提交，不会自动跟随 `main`。
+当前版本为 **1.1.0**，声明兼容 `^0.3.0-rc.3`，Host 服务与输入区槽位契约保持不变。完整变更见 [CHANGELOG.md](CHANGELOG.md)。市场索引固定到发布提交，不会自动跟随 `main`。
 
 ## 许可证
 
